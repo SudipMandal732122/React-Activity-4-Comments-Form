@@ -1,0 +1,9 @@
+.comment{
+    border:1px solid pink;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    margin-right: 15px;
+    padding: 10px;
+    width: 250px;
+    display:inline-block;
+}
