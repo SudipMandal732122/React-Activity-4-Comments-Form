@@ -21,10 +21,23 @@ This is a simple React application that allows users to add comments with a rati
 
 ## How to Run
 
-1. Clone the repository.
-2. Install dependencies using `npm install`.
-3. Start the development server with `npm start`.
-4. Open the application in your browser at `http://localhost:3000`.
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd comments-form
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+5. Open the application in your browser at the URL provided by the terminal (e.g., `http://localhost:5173` if using Vite).
 
 ## File Structure
 
